@@ -3,32 +3,32 @@ const BASE_TIMEZONE = "Australia/Sydney"; //change this to your desired base tim
 const scheduleData = [
   {
     day: "Monday", 
-    title: "No streams on Monday from here on until I need to o7 ", //Change the title of the stream here, this is what will be displayed on the schedule
-    game: " MAYBE NIGHTREIGN COZ FUCK YOU JSTN ", //Change the game being played here, this is what will be displayed on the schedule
-    start: null , //Change the start time of the stream here, this is what will be displayed on the schedule in the format of HH:MM (24-hour format), if you don't want to display a start time, set this to null.
-    end: null , //Change the end time of the stream here, this is what will be displayed on the schedule in the format of HH:MM (24-hour format), if you don't want to display an end time, set this to null.
-    status: "offline" //Change the status of the stream here, this is what will be displayed on the schedule. Options are: "live"(red), "heat"(blue), "offline"
+    title: "Wot late as stream? Just wanna get some more PB0 done o7", //Change the title of the stream here, this is what will be displayed on the schedule
+    game: " Phantom Blade 0 COZ FUCK YOU JSTN ", //Change the game being played here, this is what will be displayed on the schedule
+    start: "00:30" , //Change the start time of the stream here, this is what will be displayed on the schedule in the format of HH:MM (24-hour format), if you don't want to display a start time, set this to null.
+    end: "04:00", //Change the end time of the stream here, this is what will be displayed on the schedule in the format of HH:MM (24-hour format), if you don't want to display an end time, set this to null.
+    status: "live" //Change the status of the stream here, this is what will be displayed on the schedule. Options are: "live"(red), "heat"(blue), "offline"
   },
   {
     day: "Tuesday",
-    title: "Little Derust sesh for Roger JR then Phantom Blade 0 o7",
-    game: "Tekken 8 then PB0 COZ FUCK YOU JSTN",
+    title: "Just getting through more Phantom Blade 0 o7",
+    game: "Phantom Blade 0 COZ FUCK YOU JSTN",
     start: "20:30",
     end: "00:30",
     status: "heat"
   },
   {
     day: "Wednesday",
-    title: "More Derust sesh for Roger JR then Phantom Blade 0 o7",
-    game: "Tekken 8 then Phantom Blade 0 then maybe games with friendos COZ FUCK YOU JSTN ",
+    title: "Just getting through more Phantom Blade 0 o7",
+    game: "Phantom Blade 0 then maybe games with friendos COZ FUCK YOU JSTN ",
     start: "20:30",
     end: "01:00",
     status: "heat"
   },
   {
     day: "Thursday",
-    title: "Yeah Nah Yeah Nah Yeah Nah Yeah nah",
-    game: "Tekken 8 then maybe games with friendos COZ FUCK YOU JSTN ",
+    title: "Just getting through more Phantom Blade 0 o7 maybe games with friendos",
+    game: "Phantom Blade 0 o7 then maybe games with friendos COZ FUCK YOU JSTN ",
     start: "20:30",
     end: "01:00",
     status: "live"
@@ -43,19 +43,19 @@ const scheduleData = [
   },
   {
     day: "Saturday",
-    title: "No Stream me busy",
-    game: "No Stream me No Stream me busy COZ FUCK YOU JSTN ",
-    start: null ,
-    end: null,
-    status: "offline"
+    title: "Just getting through more Phantom Blade 0 o7",
+    game: "Phantom Blade 0 maybe games with friendos o7 COZ FUCK YOU JSTN ",
+    start: "21:00" ,
+    end: "03:00",
+    status: "heat"
   },
   {
     day: "Sunday",
-    title: "No Stream me going to a Concert o7",
+    title: "Only time will tell",
     game: " Something then maybe games with friendos COZ FUCK YOU JSTN ",
-    start: null ,
-    end: null ,
-    status: "offline"
+    start: "20:30" ,
+    end: "01:00" ,
+    status: "heat"
   }
 ];
 
