@@ -3,8 +3,8 @@ const BASE_TIMEZONE = "Australia/Sydney"; //change this to your desired base tim
 const scheduleData = [
   {
     day: "Monday", 
-    title: "Wot late as stream? Just wanna get some more PB0 done o7", //Change the title of the stream here, this is what will be displayed on the schedule
-    game: " Phantom Blade 0 COZ FUCK YOU JSTN ", //Change the game being played here, this is what will be displayed on the schedule
+    title: "If you saw you saw? LOL Also Fck you JSTN", //Change the title of the stream here, this is what will be displayed on the schedule
+    game: " Tekken 8 then STS2 COZ FUCK YOU JSTN ", //Change the game being played here, this is what will be displayed on the schedule
     start: "00:30" , //Change the start time of the stream here, this is what will be displayed on the schedule in the format of HH:MM (24-hour format), if you don't want to display a start time, set this to null.
     end: "04:00", //Change the end time of the stream here, this is what will be displayed on the schedule in the format of HH:MM (24-hour format), if you don't want to display an end time, set this to null.
     status: "live" //Change the status of the stream here, this is what will be displayed on the schedule. Options are: "live"(red), "heat"(blue), "offline"
